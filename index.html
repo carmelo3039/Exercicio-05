@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <title>Exercio-05</title>
+</head>
+
+<body>
+  <div class="container">
+
+    <span class="badge">Exercício 05</span>
+    <h1><span>String</span> índices em JS</h1>
+    <p class="subtitle">Extraindo letras de uma string sem digitá-las manualmente</p>
+
+    <!-- Code block -->
+    <div class="code-block">
+      <div class="code-header">
+        <div class="dot red"></div>
+        <div class="dot yellow"></div>
+        <div class="dot green"></div>
+        <span class="code-filename">exercicio05.js</span>
+      </div>
+      <pre>
+<span class="c-comment">// console.log("Olá, Mundo!");</span>
+ 
+<span class="c-keyword">const</span> <span class="c-const">programmingLanguage</span> <span class="c-op">=</span> <span class="c-string">'JavaScript'</span><span class="c-op">;</span>
+ 
+<span class="c-keyword">const</span> <span class="c-const">js</span> <span class="c-op">=</span> <span class="c-const">programmingLanguage</span><span class="c-op">[</span><span class="c-number">0</span><span class="c-op">]</span> <span class="c-op">+</span> <span class="c-const">programmingLanguage</span><span class="c-op">[</span><span class="c-number">4</span><span class="c-op">];</span>
+ 
+<span class="c-fn">console</span><span class="c-op">.</span><span class="c-fn">log</span><span class="c-op">(</span><span class="c-const">js</span><span class="c-op">);</span>
+    </pre>
+    </div>
+
+    <!-- Índices visuais -->
+    <div class="card">
+      <div class="card-label">Índices de "JavaScript"</div>
+      <div class="word-display" id="wordDisplay"></div>
+    </div>
+
+    <!-- Cards de explicação -->
+    <div class="cards">
+      <div class="card">
+        <div class="card-label">programmingLanguage[0]</div>
+        <div class="card-value yellow">"J"</div>
+        <div class="card-sub">Primeiro caractere → índice 0</div>
+      </div>
+      <div class="card">
+        <div class="card-label">programmingLanguage[4]</div>
+        <div class="card-value yellow">"S"</div>
+        <div class="card-sub">Quinto caractere → índice 4</div>
+      </div>
+      <div class="card">
+        <div class="card-label">Operação</div>
+        <div class="card-value pink">[0] + [4]</div>
+        <div class="card-sub">Concatenação de strings</div>
+      </div>
+      <div class="card">
+        <div class="card-label">Resultado em js</div>
+        <div class="card-value green">"JS"</div>
+        <div class="card-sub">Sem digitar manualmente</div>
+      </div>
+    </div>
+
+    <!-- Console output -->
+    <div class="console-block">
+      <div class="console-header">
+        <span>🖥 Console Output</span>
+        <span class="console-icon">▶</span>
+      </div>
+      <div class="console-body">
+        <span class="console-arrow">&gt;</span>
+        <span class="console-output" id="consoleOutput">JS</span>
+      </div>
+    </div>
+
+    <!-- Botão -->
+    <button class="btn" onclick="runCode()">
+      <span class="btn-icon">▶</span> Executar console.log(js)
+    </button>
+
+  </div>
+</body>
+
+</html>
